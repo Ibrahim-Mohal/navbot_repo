@@ -1,2 +1,3 @@
 max_speed=1.5
 battery_alert=20
+lidar_timeout=5
