@@ -1,2 +1,2 @@
-max_speed=2.0
+max_speed=1.5
 battery_alert=20
